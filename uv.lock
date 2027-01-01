@@ -153,15 +153,15 @@ wheels = [
 
 [[package]]
 name = "environs"
-version = "14.6.0"
+version = "15.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "marshmallow" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fb/c7/94f97e6e74482a50b5fc798856b6cc06e8d072ab05a0b74cb5d87bd0d065/environs-14.6.0.tar.gz", hash = "sha256:ed2767588deb503209ffe4dd9bb2b39311c2e4e7e27ce2c64bf62ca83328d068", size = 35563, upload-time = "2026-02-20T04:02:08.869Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/39/bf/692b0f63bcba55388795ec490b85fbeec0271ccd7f82041618daaf4e159b/environs-15.3.1.tar.gz", hash = "sha256:f2be70057153b43c488d572158f9389f883ff49614d98c734e5a9eb401980372", size = 38222, upload-time = "2026-12-25T15:13:12.954Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/97/a8/c070e1340636acb38d4e6a7e45c46d168a462b48b9b3257e14ca0e5af79b/environs-14.6.0-py3-none-any.whl", hash = "sha256:f8fb3d6c6a55872b0c6db077a28f5a8c7b8984b7c32029613d44cef95cfc0812", size = 17205, upload-time = "2026-02-20T04:02:07.299Z" },
+    { url = "https://files.pythonhosted.org/packages/95/bc/3914ea247d7a6253b201a94644b19672f2a39585b450c91d8c3891f23e60/environs-15.3.1-py3-none-any.whl", hash = "sha256:1a69895a6afb8ac8c851ff784abd7cc6ee1d6f154092f69d72fd41e8d18361f9", size = 17670, upload-time = "2026-12-25T15:13:11.791Z" },
 ]
 
 [[package]]
